@@ -1,0 +1,16 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"id": "zoomport.parental-controls-plus",
+	"name": "Parental Controls Plus",
+	"version": "v1.0.0",
+	"developer": "zoomport",
+	"description": "A full parental control overhaul: PIN lock, per-tab search blocking, word filter, rated-only mode, social limits and a daily play timer.",
+	"tags": ["enhancement", "interface", "online", "utility"],
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.0"
+	}
+}
