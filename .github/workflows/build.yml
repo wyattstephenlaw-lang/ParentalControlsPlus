@@ -33,6 +33,7 @@ jobs:
         uses: geode-sdk/build-geode-mod@main
         with:
           combine: true
+          path: parental-controls-plus
           target: ${{ matrix.config.target }}
 
   package:
